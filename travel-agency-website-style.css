@@ -1,0 +1,1536 @@
+#hero{
+background-image:url(img/homepage.jpeg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+width: 100%;
+min-height:75svh;
+box-sizing:border-box;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+flex-direction:column;
+position:relative;
+text-align:center;
+padding: 50px 20px;
+margin-left:0;
+margin-top:0;
+}
+
+#hero {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: 0;
+  border-radius:1000px;
+}
+
+
+#hero{
+ color:white;
+line-height:1.5;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+text-align:center;
+border-radius: 5px;
+}
+#hero h1 {
+font-size:30px;
+font-weight:bold;
+
+}
+
+#hero h2{
+ font-size:15px;
+ color:white;
+ font-weight:bold;
+font-family:verdana ;
+}
+
+.featured-content h3{
+ color:black;
+ font-size: 40px;
+ margin: 20px auto;
+ 
+}
+
+.featured-content p{
+font-family:italics;
+line-height: 1.3;
+letter-spacing:2px;
+margin-bottom:50px;
+color:#555;
+}
+
+
+
+
+
+
+
+
+
+.asia-hero{
+background-image:url(img/asia-cover-image.jpeg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+height:25vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.asia-hero{
+color: white;
+font-size:28px;
+font-weight:bold;
+margin:0;
+text-align:center;
+
+}
+
+.offer-hero{
+background-image:url(img/offer-cover.jpeg);
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+
+height:25vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.offer-hero{
+ color:white;
+font-size:28px;
+font-weight:bold;
+margin:0;
+text-align:center;
+}
+.tour-packages{
+padding:40px 5%;
+}
+
+.tour-packages > h2{
+margin-bottom:25px;
+}
+
+.tour-card{
+ display:flex;;
+flex-direction:column;
+height:100%;
+background: #fff;
+border-radius:4px;
+overflow:hidden;
+box-shadow: 0 8px 18px rgba(0,0,0.18);
+} 
+
+.tour-image{
+width:400px;
+position:relative;
+overflow:hidden;
+height: 300px;
+
+}
+
+.tour-image img{
+width:100%;
+height:100%;
+display:block;
+object-fit:cover; 
+
+}
+
+
+
+
+
+.view-tour {
+ position:absolute;
+ z-index: 2;
+ top: 50%;
+ left: 50%;
+ transform: translate(-50%, -50%);
+ display:flex;
+ align-items:center;
+ gap: 18px;
+ color: white;
+ text-decoration:none;
+ font-size: 10px;
+ font-weight:bold;
+ white-space:nowrap;
+}
+
+.tour-arrow{
+ width: 70px;
+ height: 70px;
+ display:inline-flex;
+ justify-content:center;
+ align-items:center;
+ background:white;
+ color:#075363;
+ font-size:40px;
+ border-radius:50px;
+}
+
+.tour-info{
+ padding:25px 30px 30px;
+ color:#333;
+}
+
+.tour-code{
+ color:#075363;
+ font-family:Verdana, Geneva, Tahoma, sans-serif;
+ background:#f4e9e4;
+ border-radius:8px;
+ padding:8px 12px;
+ margin-bottom: 15px;
+}
+
+.tour-info h3{
+ color:black;
+font-size: 25px;
+line-height: 1.4;
+margin-bottom:15px;
+}
+
+.tour-duration{
+font-family:Georgia, 'Times New Roman', Times, serif;
+font-size: 18px;
+color:#555;
+}
+
+.tour-description{
+ font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 17px;
+line-height: 1.8;
+color:#555;
+}
+
+.tour-price{
+ margin-top: 20px;
+ font-size:19px;
+ color:#075363;
+}
+
+@media(max-width:600px){
+.tour.image{
+height:250px;
+}
+}
+.tour-card{
+width:100%;
+width:100%;
+}
+
+.view-tour{
+font-size:40px ;
+gap:13px
+}
+
+.tour-arrow{
+width:38px;
+height:38px;
+font-size:32px;
+}
+
+.tour-info{
+ padding:20px;
+}
+
+.tour-info h3{
+font-size:25px;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.europe-hero{
+background-image:url(img/europe-cover-image.jpeg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+height:25vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+ 
+}
+
+.europe-hero{
+font-size:28px;
+font-weight:bold;
+color:white;
+margin:0;
+text-align:center;
+}
+
+.southamerica-hero{
+ background-image:url(img/south-america-image.jpeg);
+ background-size:cover;
+ background-position:center;
+ background-repeat:no-repeat;
+ 
+ height:25vh;
+ 
+ display:flex;
+ align-items:center;
+ justify-content:center;
+
+}
+
+.southamerica-hero{
+color:white;
+font-size:28px;
+font-weight:bold;
+margin:0;
+text-align:center;
+
+}
+
+.africa-middle-east-hero{
+background-image:url(img/africa-middle-east.jpeg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+height: 25vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.africa-middle-east-hero{
+color:white;
+text-align:center;
+margin:0;
+font-weight:bold;
+font-size:28px;
+}
+
+.dubai-india-hero{
+background-image:url(img/destination.jpeg);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+height:25vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.dubai-india-hero{
+ color:white;
+ font-size: 28px;
+ font-weight:bold;
+ margin:0;
+ text-align:center;
+}
+
+.china-hero{
+ background-image:url(img/china-destination.jpeg);
+ background-size:cover;
+ background-repeat:no-repeat;
+ background-position:center;
+ 
+ height: 25vh;
+ display:flex;
+ justify-content:center;
+ align-content:center;
+ 
+ height: 25vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+
+.china-hero{
+ color:white;
+ font-size:28px;
+ font-size-adjust:bold;
+ margin:0;
+ 
+}
+
+.featured-destination{
+display:flex;
+gap:25px;
+overflow-x:auto;
+}
+
+.destination-card,
+.asian-tours-card,
+.south-america-card,
+.africa-and-middle-east-tours-card,
+.dubai-india-tours-card,
+.china-tours-card{
+height:400px;
+min-width:300px;
+flex:0 0 60%;
+display:flex;
+align-items:center;
+justify-content:center;
+background-repeat:no-repeat;
+background-size:cover;
+background-position:center;
+border-radius:12px;
+text-decoration:none;
+margin:0 auto;
+
+
+
+
+
+
+
+}
+
+
+.destination-card{
+background-image: url(img/europe-main-image.jpeg);
+}
+
+.asian-tours-card{
+background-image: url(img/asia-main-image.jpeg);
+}
+
+.south-america-card{
+background-image: url(img/south-america-main-image.jpeg);
+}
+
+.africa-and-middle-east-tours-card{
+background-image:url(img/africa-middle-east-main-image.jpeg);
+}
+
+.dubai-india-tours-card{
+background-image: url(img/dubai-india-main-image.jpeg);
+}
+
+.china-tours-card{
+background-image: url(img/china-main-image.jpeg);
+}
+
+
+.featured-destination h3{
+color:white;
+font-size:28px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;;
+text-align:center;
+position:relative;
+z-index: 1;
+}
+
+.featured-destination a{
+position:relative;
+overflow:hidden;
+transition:box-shadow .4s;
+}
+
+.featured-destination a::before{
+position:absolute;
+content:"";
+inset: 0;
+background: rgba(0,55,70,0.7);
+opacity:0;
+transition:opacity .4s;
+}
+
+.featured-destination a:hover::before,
+.featured-destination a.active::before{
+opacity:1; 
+}
+
+.featured-destination a.active{
+box-shadow:0 12px 20px rgba(0,0,0,.25)
+}
+
+
+
+.special-offer {
+ 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 45px;
+}
+
+
+
+
+.offer-banner {
+ width: 100%;
+ max-width: 1200px;
+ box-sizing: border-box;
+ background: #00454d;
+ color: white;
+ text-align: center;
+ padding: 25px 30px;
+ border-radius: 120px;
+ 
+}
+
+.offer-banner h2 {
+ font-size: clamp(22px, 3vw, 40px);
+  font-weight: normal;
+ margin: 0 0 10px;
+ 
+}
+
+.offer-banner p {
+ color: #c8d4d5;
+ font-size: clamp(15px, 2vw, 25px);
+ margin: 8px 0;
+ 
+}
+
+.discover-button {
+ display: inline-block;
+ background: #c49a82;
+ color: white;
+ text-decoration: none;
+ padding: 25px 45px;
+ border-radius: 15px;
+ font-size: 22px;
+ letter-spacing: 4px;
+ text-transform: uppercase;
+ text-align: center;
+}
+
+.discover-button:hover {
+ background: #a77d66;
+}
+
+
+@media (max-width: 600px) {
+ .offer-banner {
+  border-radius: 45px;
+  padding: 25px 20px;
+  
+ }
+ 
+ .discover-button{
+  padding: 18px 25px;
+  font-size: 16px;
+  letter-spacing:2px;
+}
+}
+
+.section-heading h3{
+font-size: 30px;
+margin-bottom:25px;
+}
+
+.heading-stroke{
+height:5px;
+width:50px;
+display:block;
+ background-color: #c49a82;
+ 
+}
+
+
+.description{
+color:#555;
+}
+
+
+
+
+
+
+.itinery-head {
+  display:flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.day-circle {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #1b4150;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  line-height: 1.1;
+  font-size: 16px;
+}
+
+.day-title {
+  flex: 1;
+}
+
+.day-title h2,
+.day-title h3 {
+  margin: 0;
+  font-family:"Figtree", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.day-title h2 { color: #1b4150; font-weight: 700; }
+.day-title h3 { color: #5b7b85; font-weight: 600; }
+
+.toggle-btn {
+  background:none;
+  border:none;
+  color: #1b4150;
+  font-size: 28px;
+  cursor:pointer;
+  margin-left:auto;
+}
+
+
+
+
+
+
+
+/* ---------- Basics ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding:0 20px;
+    
+}
+
+/* ---------- Header ---------- */
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 0px 0;
+    background: white;
+    margin-bottom:0;
+}
+
+header h1 {
+    margin: 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    color: #c49a82;
+}
+
+/* ---------- Hamburger button ---------- */
+.menu-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 34px;
+    height: 18px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.menu-btn span {
+    display: block;
+    width: 60%;
+    height: 2px;
+    background: #555;
+}
+
+
+
+
+/* ---------- Full screen menu (hidden until opened) ---------- */
+#nav-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #f2f2f2;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+    z-index: 1000;
+    overflow-y: auto;
+
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0.3s ease;
+}
+
+#nav-menu.active {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+/* ---------- Close button ---------- */
+.close-btn {
+    display: block;
+    width: 100%;
+    height: 100px;
+    padding: 20px 25px;
+    text-align: right;
+    background: white;
+    border: none;
+    color: #c49a82;
+    font-size: 40px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+/* ---------- Menu links and dropdown buttons ---------- */
+#nav-menu a,
+.dropdown-toggle {
+    display: block;
+    padding: 22px 20px;
+    border-bottom: 1px solid #ddd;
+    color: #555;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.2;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.dropdown-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    font-family: inherit;
+    letter-spacing: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+/* ---------- Dropdown arrow ---------- */
+.chevron {
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid #222;
+    border-bottom: 2px solid #222;
+    transform: rotate(45deg);
+    transition: transform 0.3s ease;
+}
+
+.dropdown-toggle.open .chevron {
+    transform: rotate(-135deg);
+}
+
+/* ---------- Sub-links ---------- */
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+}
+
+.submenu.open {
+    max-height: 500px;
+    border-bottom: 1px solid #ddd;
+}
+
+#nav-menu .submenu a {
+    padding: 16px 20px;
+    border-bottom: none;
+    color: #888;
+}
+
+
+
+.brand img {
+  width: 180px;
+  height:auto;
+}
+
+@media (max-width: 600px) {
+  .brand img {
+    width: 140px;
+   
+ 
+  }
+}
+
+
+.featured-card {
+  flex: 0 0 75%;
+  min-width: 300px;
+  min-height: 400px;
+  scroll-snap-align: start;
+  position:relative;
+  border-radius: 12px;
+  background-color: #2d4a2d;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  justify-content: flex-end;
+  padding: 24px;
+  overflow:hidden;
+  color: #fff;
+  text-decoration:none;
+  margin: 40px auto;
+}
+.featured-card::before {
+  content: "";
+  position:absolute;
+  inset: 0;
+  background:linear-gradient(to top, rgba(0,0,0,.6), transparent 50%);
+}
+.featured-card > * { position: relative; }
+.featured-card h3 { margin: 0 0 8px; font-size: 1.8rem; color: #fff; }
+.featured-card .meta { display: flex; justify-content: space-between; color: #fff; }
+
+
+
+.itinery-head {
+  display:flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.day-title {
+  flex: 1;
+}
+
+.day-title h2,
+.day-title h3 {
+  margin: 0;
+  font-family:"Figtree", sans-serif;
+  font-size: 18px;
+  line-height: 1.3;
+  
+}
+
+.day-title h2 { color: #1b4150; font-weight: 700; }
+.day-title h3 { color: #5b7b85; font-weight: 600; }
+
+.toggle-btn {
+  background:none;
+  border:none;
+  color: #1b4150;
+  font-size: 28px;
+  cursor:pointer;
+  margin-left:auto;
+}
+
+
+
+/* =====================================
+   1. COMPLETE DAILY ITINERARY CARD
+===================================== */
+
+.itinery-card {
+  background: #ffffff;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =====================================
+   2. ACCOMMODATION AND MEALS
+===================================== */
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px;
+  margin-top: 18px;
+  border-radius: 12px;
+
+  /* Translucent beige background */
+  background: rgba(196, 154, 130, 0.16);
+
+  border: 1px solid rgba(196, 154, 130, 0.25);
+}
+
+
+/* =====================================
+   3. BED AND CUTLERY ICONS
+===================================== */
+
+.info-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(196, 154, 130, 0.30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00454D;
+  font-size: 27px;
+}
+
+/* Bed symbol */
+.icon-bed::before,
+.info-bed::before {
+  content: "\f236";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+/* Cutlery symbol */
+.icon-meal::before,
+.info-meal::before {
+  content: "\f2e7";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+}
+
+
+/* =====================================
+   4. INFORMATION TEXT
+===================================== */
+
+.info-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.info-body .label {
+  margin: 0;
+  font-family: "Figtree", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #00454D;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.info-body a {
+  color: #00454D;
+  font-family: "Figtree", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.info-body a:hover {
+  color: #C49A82;
+}
+
+.info-body .tier {
+  align-self: flex-start;
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 8px;
+  background: #00454D;
+  color: #ffffff;
+  font-family: "Figtree", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+
+.stars {
+  color: #C49A82;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.tour-meals {
+  margin: 0;
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  color: #45636A;
+}
+
+
+/* =====================================
+   5. ITINERARY DESCRIPTION
+===================================== */
+
+.itinery-description {
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.3px;
+  color: #405C62;
+  margin-top: 25px;
+}
+
+
+/* =====================================
+   6. TOGGLE BUTTON
+===================================== */
+
+.toggle-btn {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border: 1px solid rgba(0, 69, 77, 0.2);
+  border-radius: 50%;
+  background: #F8F3F0;
+  color: #00454D;
+  font-size: 23px;
+  font-weight: 400;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+  background: #00454D;
+  color: #ffffff;
+}
+
+
+/* =====================================
+   7. TOUR INCLUSIONS
+===================================== */
+
+.inclusion-item {
+  font-family: "Figtree", sans-serif;
+  font-size: 16px;
+}
+
+
+/* =====================================
+   8. MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+  .itinery-card {
+    padding: 18px;
+    margin-top: 40px;
+  }
+
+  .info-card {
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .info-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+
+  .info-body a {
+    font-size: 15px;
+  }
+
+  .itinery-description {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .toggle-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+  }
+}
+
+
+.tour-itinery h2 {
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+
+
+}
+
+
+.contact-card {
+  background: #bc967f;
+  border-radius: 20px;
+  padding: 12px 12px 14px;
+  margin: 24px auto;
+  text-align: center;
+}
+
+.contact-card h2 {
+  font-family: "Playfair Display", serif;
+  font-weight:12px;
+  font-size: clamp(28px, 10vw, px);
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.contact-card p {
+  font-family: "Karla", sans-serif;
+  font-size: clamp(13px, 3.6vw, 18px);
+  color: #222;
+  margin: 0 0 18px;
+}
+
+.contact-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: clamp(8px, 2.5vw, 20px);
+}
+
+.contact-phone {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: clamp(20px, 6vw, 36px);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.contact-phone svg {
+  width: clamp(20px, 5.5vw, 30px);
+  height: clamp(20px, 5.5vw, 30px);
+  flex-shrink: 0;
+}
+
+.divider {
+  display: block;
+  width: 2px;
+  height: clamp(30px, 8vw, 48px);
+  background: #fff;
+  border: 0;
+  flex-shrink: 0;
+}
+
+.inquiry-btn {
+  display: inline-block;
+  background: #18404b;
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: clamp(14px, 4vw, 22px);
+  letter-spacing: clamp(1px, 0.7vw, 4px);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: clamp(10px, 3vw, 18px) clamp(12px, 4vw, 40px);
+  border-radius: 10px;
+}
+
+
+
+.reviews-card {
+  background: #f7f7f7;
+  border-radius: 20px;
+  padding: 28px 16px;
+  margin: 24px auto;
+  text-align: center;
+  font-family: "Karla", sans-serif;
+}
+
+.reviews-title {
+  font-size: clamp(24px, 7vw, 34px);
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.google-logo {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+.reviews-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.rating-number {
+  font-size: clamp(26px, 7vw, 34px);
+  color: #111;
+}
+
+/* gray base stars */
+.g-stars{
+  position:relative;
+  display:inline-block;
+  font-size: clamp(24px, 7vw, 34px);
+  line-height: 1;
+  letter-spacing: 2px;
+  color: #b0b0b0;
+}
+
+/* dark stars on top, clipped to 4.3 / 5 = 86% */
+.g-stars-fill {
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 86%;
+  overflow:hidden;
+  white-space:nowrap;
+  color: #18404b;
+}
+
+/* gray stars underneath (same text) */
+.g-stars::before {
+  content: "★★★★★";
+}
+
+.rating-count {
+  font-size: 16px;
+  color: #777;
+}
+
+.review-btn {
+  display: inline-block;
+  background: #bc967f;
+  color: #111;
+  text-decoration: none;
+  font-size: clamp(16px, 4.5vw, 20px);
+  font-weight: 500;
+  padding: 14px 32px;
+  border-radius: 50px;
+}
+
+
+.brush-divider {
+  width: 100%;
+  margin: 40px 0;
+  line-height: 0;
+}
+
+.brush-divider svg {
+  display:block;
+  width: 100%;
+  height: 20px;
+  margin-top: 15px;
+}
+
+
+.promo-block {
+  text-align: center;
+  padding: 5px 5px 0;
+}
+
+.promo-block h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(18px, 7vw, 20px);
+  line-height: 1.1;
+  color: #111;
+  margin: 0 0 12px;
+}
+
+.promo-block p {
+  font-family: "Karla", sans-serif;
+  font-size: clamp(15px, 4vw, 19px);
+  color: #222;
+  margin: 0 0 25px;
+}
+
+.promo-btn {
+  display: block;
+  width: min(66%, 320px);
+  margin: 0 auto;
+  box-sizing: border-box;
+  background: #18404b;
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 22px;
+  letter-spacing: 3px;
+  text-decoration: none;
+  padding: 16px 0;
+  border-radius: 10px;
+}
+
+/* short brush-style divider */
+.short-brush {
+  width: min(60%, 260px);
+  height: 8px;
+  margin: 48px auto 24px;
+  background: linear-gradient(to right, #d4d4d4 0%, #cfcfcf 70%, transparent 100%);
+  clip-path: polygon(0 40%, 25% 20%, 55% 45%, 80% 25%, 100% 40%, 100% 70%, 70% 80%, 40% 65%, 15% 85%, 0 70%);
+}
+
+/* back-to-top arrow */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 24px;
+  line-height: 0;
+  z-index: 50;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+.keep-in-touch {
+  text-align: center;
+  padding: 32px 16px 48px;
+}
+
+.keep-in-touch h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(18px, 7vw, 20px);
+  line-height: 1.1;
+  color: #111;
+  margin: 0 0 14px;
+}
+
+.keep-in-touch p {
+  font-family: "Karla", sans-serif;
+  font-size: clamp(18px, 4vw, 20px);
+  color: #222;
+  margin: 0 0 24px;
+}
+
+.social-icons {
+  display:flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.social-icons a {
+  color: #dcc3b4;
+  line-height: 0;
+  text-decoration:none;
+  transition:color 0.2s;
+}
+
+.social-icons svg {
+  width: 30px;
+  height: 30px;
+  display: block;
+  margin-bottom: 0;
+}
+
+.social-icons a:hover {
+  color: #bc967f;
+}
+
+
+.footer {
+  background: #fff;
+  padding: 75px 7%;
+  color: #104550;
+}
+
+
+.footer-left a {
+  color: #104550;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Right column */
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 20px;
+  width: 100%;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-section h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 5px;
+}
+
+.footer-section h3 span {
+  margin-left: 12px;
+  
+}
+
+.footer-section a {
+  color: #104550;
+  text-decoration: none;
+  font-size: 19px;
+  letter-spacing: 1.5px;
+}
+
+/* Hover effect */
+
+.footer a:hover {
+  opacity: 0.65;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 650px) {
+
+  .footer {
+    padding: 50px 7%;
+  }
+
+
+  .footer-left {
+    gap: 22px;
+  }
+
+  .footer-right {
+    gap: 40px;
+  }
+
+  .footer-left a {
+    font-size: 18px;
+  }
+
+  .footer-section h3 {
+    font-size: 18px;
+    
+  }
+
+  .footer-section a {
+    font-size: 16px;
+    
+  }
+
+}
+
+
+/* TRUST STRIP */
+.footer-trust {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 25px 20px;
+}
+
+/* LOGO SIZES */
+.trust-membership img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+}
+
+.trust-security img {
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* BACK TO TOP */
+.footer-trust .back-to-top {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* PAYMENT LOGOS */
+.footer-payments {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 20px 25px;
+}
+
+.footer-payments img {
+  width: 65px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .footer-trust {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .trust-membership img {
+    width: 140px;
+  }
+  
+  .trust-security img {
+    width: 200px;
+  }
+  
+  .footer-trust .back-to-top svg {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .footer-payments img {
+    width: 50px;
+  }
+}
+
+
+.footer-copyright {
+  margin-top: 70px;
+}
+
+.itinery-content.collapsed {
+  display:none;
+}
+
+
+.desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  line-height: 1.8;
+  
+}
+.desc.expanded {
+  display: block;
+  -webkit-line-clamp: unset;
+}
+.toggle {
+  text-decoration: underline;
+  color: #444;
+  cursor: pointer;
+}
+
+
+.tours-page {
+  
+  margin: 0;
+  
+  padding: 0;
+  
+}
